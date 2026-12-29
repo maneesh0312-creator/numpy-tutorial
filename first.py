@@ -1,0 +1,3 @@
+stdName = "Abhishek"
+
+print(stdName)
